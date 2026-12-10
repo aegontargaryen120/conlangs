@@ -90,3 +90,9 @@
 - (Word) Sleep: Ecsa
 - Beneath: Lund
 - Earth: Spel
+- (Verb) Do: Ufes
+- (Word) Do: Ufsa
+- (Verb) Understand: Owanes
+- (Word) Understand: Owansa
+- Exactly: Vas
+- Here: Fega

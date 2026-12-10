@@ -4,4 +4,4 @@
 # [`amazon-spraeche`](./amazon-spraeche) contains the conlang I'm building using the *Dune* method
 # Byeee!!!
 > [!NOTE]
-> If you see `!@` in my commits, it literally means *Added new words*.
+> If you see `!@` in my commits, it literally means *Added new words*. And if you see something `@!README` or `@!METHOD`, it means I updated that specific file.
